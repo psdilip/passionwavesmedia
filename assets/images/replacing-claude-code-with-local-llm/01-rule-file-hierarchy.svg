@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Diagram: a root-level repos folder holding AGENTS.md, .clinerules, and opencode.json sets an immutable security baseline. Two project folders, project-a and project-b, each extend it with their own AGENTS.md but cannot override the root's security rules.">
+  <rect x="1" y="1" width="798" height="398" rx="20" fill="#FFFFFF" stroke="#ECE7E1" stroke-width="2"/>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1D1A22" opacity="0.55"/>
+    </marker>
+  </defs>
+
+  <!-- security baseline badge -->
+  <rect x="302" y="16" width="196" height="24" rx="12" fill="#E5468A" opacity="0.12"/>
+  <text x="400" y="32" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="10.5" letter-spacing="1" fill="#E5468A" font-weight="600">IMMUTABLE SECURITY BASELINE</text>
+
+  <!-- root box -->
+  <rect x="280" y="56" width="240" height="118" rx="14" fill="#FFFFFF" stroke="#6B4EE6" stroke-width="2.2"/>
+  <text x="300" y="86" font-family="JetBrains Mono, ui-monospace, Menlo, monospace" font-size="15" font-weight="700" fill="#1D1A22">repos/</text>
+  <text x="312" y="107" font-family="JetBrains Mono, ui-monospace, Menlo, monospace" font-size="12.5" fill="#6E6A73">AGENTS.md</text>
+  <text x="312" y="125" font-family="JetBrains Mono, ui-monospace, Menlo, monospace" font-size="12.5" fill="#6E6A73">.clinerules/</text>
+  <text x="312" y="143" font-family="JetBrains Mono, ui-monospace, Menlo, monospace" font-size="12.5" fill="#6E6A73">opencode.json</text>
+
+  <!-- connectors -->
+  <line x1="400" y1="174" x2="400" y2="210" stroke="#1D1A22" stroke-opacity="0.35" stroke-width="1.8"/>
+  <line x1="190" y1="210" x2="610" y2="210" stroke="#1D1A22" stroke-opacity="0.35" stroke-width="1.8"/>
+  <line x1="190" y1="210" x2="190" y2="252" stroke="#1D1A22" stroke-opacity="0.55" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="610" y1="210" x2="610" y2="252" stroke="#1D1A22" stroke-opacity="0.55" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <text x="190" y="236" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#6E6A73">extends</text>
+  <text x="610" y="236" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#6E6A73">extends</text>
+
+  <!-- project-a box -->
+  <rect x="50" y="256" width="280" height="96" rx="14" fill="#FFFFFF" stroke="#22B0C4" stroke-width="2.2"/>
+  <text x="70" y="288" font-family="JetBrains Mono, ui-monospace, Menlo, monospace" font-size="14" font-weight="700" fill="#1D1A22">project-a/</text>
+  <text x="82" y="310" font-family="JetBrains Mono, ui-monospace, Menlo, monospace" font-size="12.5" fill="#6E6A73">AGENTS.md</text>
+  <text x="70" y="334" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#22B0C4">can't weaken the security floor</text>
+
+  <!-- project-b box -->
+  <rect x="470" y="256" width="280" height="96" rx="14" fill="#FFFFFF" stroke="#FF6B4A" stroke-width="2.2"/>
+  <text x="490" y="288" font-family="JetBrains Mono, ui-monospace, Menlo, monospace" font-size="14" font-weight="700" fill="#1D1A22">project-b/</text>
+  <text x="502" y="310" font-family="JetBrains Mono, ui-monospace, Menlo, monospace" font-size="12.5" fill="#6E6A73">AGENTS.md</text>
+  <text x="490" y="334" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#FF6B4A">can't weaken the security floor</text>
+</svg>

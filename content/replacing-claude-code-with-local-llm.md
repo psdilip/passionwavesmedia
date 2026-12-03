@@ -120,6 +120,9 @@ Once I moved from raw Ollama into actual coding agents (Continue.dev, Cline, Aid
 
 Rather than duplicating rules per tool, the better structure was a root-level configuration that cascades into individual projects:
 
+![Diagram of a root repos folder holding AGENTS.md, .clinerules, and opencode.json, labeled immutable security baseline, with arrows extending down to project-a and project-b, each with their own AGENTS.md that can't override the root's security rules](assets/images/replacing-claude-code-with-local-llm/01-rule-file-hierarchy.svg)
+*The root sets the security floor once. Every project extends it, but none of them can weaken it.*
+
 ```
 repos/                     ← global rules (immutable security baseline)
 ├── AGENTS.md
@@ -174,6 +177,21 @@ Day to day, I stopped defaulting to the most expensive/highest-effort model for 
 One thing I'm holding onto loosely: one of Claude Code's own creators has talked about periodically deleting your skills and CLAUDE.md files (every six months or so) and running without them for a while, just to see how much the underlying model has actually improved on its own. His point was that scaffolding you built around a weaker model's limitations can quietly become dead weight once the model itself gets better at the things you were compensating for. I haven't done that test yet, but it's a good discipline: the goal isn't to accumulate rules forever, it's to only keep the ones still doing real work.
 
 The next piece I haven't wired in yet: an AWS MCP server. Since a good chunk of what I use Claude for is AWS architecture review and API work, pulling live documentation straight from the source instead of relying on training data would close a real gap.
+
+## How you can use AI to build your brand
+
+The same system in Lesson 6, a root file that sets the non-negotiable rules and lets everything downstream extend it, is exactly what makes AI useful for building a brand instead of just writing code. PassionWavesMedia runs on this idea already: a written set of rules (voice, what every review must include, how to handle hours and prices, when to flag something as unverified) gives an agent a consistent floor to draft from, the same way `AGENTS.md` gives a coding agent a consistent floor to code from.
+
+That split matters because the failure mode is the same one Lesson 3 already covered. Skip the rules file and the agent hallucinates: a tool call fabricated from fragments, or a brand voice fabricated from nothing, both come from the same root cause, not enough real context up front.
+
+A few things that transferred directly from the coding side to the brand side:
+
+- **Write the voice down once, at the root.** Tone, banned phrases, required elements (address, hours, a verdict), SEO basics (title, meta description, schema). Every new piece of content extends that file instead of reinventing the voice from scratch.
+- **Treat AI output as a draft, not a publish button.** The same discipline from Lesson 3 (verify tool calls before trusting them) applies to verify facts (names, addresses, prices) before anything goes live.
+- **Let AI own the repeatable plumbing, not the judgment.** Formatting, schema markup, alt text, consistent structure: an agent is good at that. Whether a place is actually worth recommending still needs a person who was there.
+- **Know the ceiling, same as Lesson 7.** AI can produce a draft fast and keep every post structurally consistent. It cannot replace the on-the-ground experience that makes a review worth reading in the first place.
+
+Build the rules once, let the brand extend them, and keep a human in the loop for anything a reader is actually trusting you on.
 
 ## A closing thought on the trade-off
 
