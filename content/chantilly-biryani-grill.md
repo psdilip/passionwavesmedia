@@ -9,9 +9,6 @@ date: 2026-12-01
 
 We moved to Virginia not long ago and needed an Indian restaurant we could count on. Chantilly Biryani Grill is that place, and right now it's the only Indian spot we go to. We've been twice, both visits were good, and we'd send anyone there.
 
-![Herb-and-spice coated chicken pieces topped with red onion rings in a takeout box, in afternoon sun](assets/images/chantilly-biryani-grill/01-takeout-herb-chicken.jpg)
-*Chicken pieces coated in herbs and spices, red onion piled on top, opened up at the table in the afternoon sun*
-
 ### The room
 
 The interior is the first thing you notice. It's modern, it's clean, and it's a room you're happy to sit down in for a long meal.
@@ -21,9 +18,6 @@ The interior is the first thing you notice. It's modern, it's clean, and it's a 
 The service stood out as much as the food. The staff are respectful and make sure you have everything you need. They also communicate well and work together like a family, which makes a big difference at the table.
 
 ### What we ordered
-
-![A black takeout bowl of saucy red-orange chicken on a table by a sunny window](assets/images/chantilly-biryani-grill/02-takeout-saucy-chicken.jpg)
-*A bowl of saucy, red-orange chicken, same table, same sun*
 
 - **Order:** the Chicken Dum Biryani. It's the dish we love most. "Dum" means the rice and marinated meat are cooked together on low heat in a sealed pot, and the restaurant describes this one as [bone-in chicken marinated with spices and cooked with basmati rice](https://biryanigrill.com/)
 - **Also get:** the Chicken 65, a South Indian classic of spiced fried chicken that usually arrives as a starter
