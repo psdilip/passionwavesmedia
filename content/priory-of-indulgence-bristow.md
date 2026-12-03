@@ -21,7 +21,7 @@ The space is moody and beautiful. Exposed brick runs along one wall, a tin ceili
 
 ### The people
 
-This is a family owned shop, and it shows. We talked with the family, who walked us through everything without any rush. They encourage samples, and the staff were sweet and patient.
+This is a family owned shop, and it was really nice to talk with the chef's mother, who walked us through everything. They encourage samples, and the staff were sweet and patient.
 
 You can taste the European training.
 
