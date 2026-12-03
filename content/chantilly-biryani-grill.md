@@ -7,6 +7,9 @@ excerpt: Dum biryani, Chicken 65 and Karampodi Chicken in Chantilly, VA, plus a 
 date: 2026-12-01
 ---
 
+![Signature dum biryani at Biryani Grill, from the restaurant's website](assets/images/chantilly-biryani-grill/01-chicken-dum-biryani.jpg)
+*Photo: Biryani Grill, from the [restaurant's website](https://biryanigrill.com/). This is their photo of chicken dum biryani, not a photo from our visit.*
+
 We moved to Virginia not long ago and needed an Indian restaurant we could count on. Chantilly Biryani Grill is that place, and right now it's the only Indian spot we go to. We've been twice, both visits were good, and we'd send anyone there.
 
 ### The room
