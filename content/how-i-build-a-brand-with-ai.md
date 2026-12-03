@@ -25,13 +25,13 @@ I set up a separate email just for the brand, and separate accounts to go with i
 
 Once the brand had its own email and accounts, I built it like a small company. Instead of one helper doing everything, I set up a hierarchy, with each AI bot playing a specific role.
 
-A Chief of Staff coordinates the work and keeps it moving. A Writer drafts in my voice. A Photo bot preps images so they are ready to share. A Reviewer checks quality and facts before anything goes out. A Publisher takes work I have approved and turns it into articles on the site. Each bot gets only the permissions it needs for its own job, and nothing more. A narrow job is easier to trust, and it is easier to correct when something does not sound like me.
+A Chief of Staff bot coordinates the work and keeps it moving. A Writer bot drafts in my voice. A Photo bot preps images so they are ready to share. A Reviewer bot checks quality and facts before anything goes out. A Publisher bot takes work I have approved and turns it into articles on the site. Each bot gets only the permissions it needs for its own job, and nothing more. A narrow job is easier to trust, and it is easier to correct when something does not sound like me.
 
 Here is how the work flows through that structure.
 
-![Team flowchart showing you at the top, sending an idea and notes to the Chief of Staff, who routes work to the Writer and Photo bot. Their work goes to the Reviewer, then to approval. After approval, the Publisher sends articles to the website and social, and the Chief of Staff posts Google reviews](assets/images/how-i-build-a-brand-with-ai/01-team-diagram.png)
+![Team flowchart showing you at the top, sending an idea and notes to the Chief of Staff bot, who routes work to the Writer bot and Photo bot. Their work goes to the Reviewer bot, then to approval. After approval, the Publisher bot sends articles to the website and social, and the Chief of Staff bot posts Google reviews](assets/images/how-i-build-a-brand-with-ai/01-team-diagram.png)
 
-I sit at the top, and everything still needs my approval before it goes anywhere. I start with an idea and my notes. The Chief of Staff routes that work to the Writer and the Photo bot. The draft and the prepped photos go to the Reviewer. The Reviewer brings the reviewed work back to me. Once I approve it, the Chief of Staff posts the Google reviews, and the Publisher turns approved work into articles on the website and social. Nothing is published until I say yes.
+I sit at the top, and everything still needs my approval before it goes anywhere. I start with an idea and my notes. The Chief of Staff bot routes that work to the Writer bot and the Photo bot. The draft and the prepped photos go to the Reviewer bot. The Reviewer bot brings the reviewed work back to me. Once I approve it, the Chief of Staff bot posts the Google reviews, and the Publisher bot turns approved work into articles on the website and social. Nothing is published until I say yes.
 
 ## Stay authentic
 
