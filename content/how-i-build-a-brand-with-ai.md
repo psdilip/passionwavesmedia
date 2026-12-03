@@ -29,7 +29,7 @@ A Chief of Staff coordinates the work and keeps it moving. A Writer drafts in my
 
 Here is how the work flows through that structure.
 
-![Team flowchart showing you at the top, sending an idea and notes to the Chief of Staff, who routes work to the Writer and Photo bot. Their work goes to the Reviewer, then back to you for review and approval. After approval, the Publisher sends articles to the website and social, and the Chief of Staff posts Google reviews](assets/images/how-i-build-a-brand-with-ai/01-team-diagram.png)
+![Team flowchart showing you at the top, sending an idea and notes to the Chief of Staff, who routes work to the Writer and Photo bot. Their work goes to the Reviewer, then to approval. After approval, the Publisher sends articles to the website and social, and the Chief of Staff posts Google reviews](assets/images/how-i-build-a-brand-with-ai/01-team-diagram.png)
 
 I sit at the top, and everything still needs my approval before it goes anywhere. I start with an idea and my notes. The Chief of Staff routes that work to the Writer and the Photo bot. The draft and the prepped photos go to the Reviewer. The Reviewer brings the reviewed work back to me. Once I approve it, the Chief of Staff posts the Google reviews, and the Publisher turns approved work into articles on the website and social. Nothing is published until I say yes.
 
