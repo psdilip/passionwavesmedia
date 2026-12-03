@@ -36,5 +36,4 @@ We recommend it and will be back. We gave it five stars on [Google](https://www.
 
 * **Where:** [13257 Worth Avenue, Woodbridge, VA 22192](https://www.google.com/maps/search/?api=1&query=Wonder+Smoketown+Station,+13257+Worth+Avenue,+Woodbridge,+VA+22192)
 * **Hours:** Daily, 10:30 AM to 11:30 PM (from the [restaurant's website](https://www.wonder.com/food-delivery-locations/smoketown-station). Please double check before you go)
-* **Phone:** (855) 818 5755
 * **Website:** [wonder.com](https://www.wonder.com/food-delivery-locations/smoketown-station)
