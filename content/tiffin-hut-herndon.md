@@ -27,10 +27,10 @@ The place was packed, but the service was quick and diligent. The space itself i
 
 ### Verdict
 
-We recommend it and will be back. We gave it five stars on [Google](https://www.google.com/maps/search/?api=1&query=Tiffin+Hut,+2338+Woodland+Crossing+Dr+Ste+A,+Herndon,+VA+20171).
+We recommend it and will be back. We gave it five stars on [Google](https://www.google.com/maps/place/Tiffin+Hut/@38.9491858,-77.3958077,17z/data=!3m1!4b1!4m6!3m5!1s0x89b647cdb991c027:0x8ee0da4921a261da!8m2!3d38.9491858!4d-77.3958077!16s%2Fg%2F11w9bvycb_).
 
 ### Find us
 
 <iframe src="https://maps.google.com/maps?q=Tiffin+Hut,+2338+Woodland+Crossing+Dr+Ste+A,+Herndon,+VA+20171&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" title="Tiffin Hut, Herndon VA"></iframe>
 
-* **Where:** [2338 Woodland Crossing Dr Ste A, Herndon, VA 20171](https://www.google.com/maps/search/?api=1&query=Tiffin+Hut,+2338+Woodland+Crossing+Dr+Ste+A,+Herndon,+VA+20171)
+* **Where:** [2338 Woodland Crossing Dr Ste A, Herndon, VA 20171](https://www.google.com/maps/place/Tiffin+Hut/@38.9491858,-77.3958077,17z/data=!3m1!4b1!4m6!3m5!1s0x89b647cdb991c027:0x8ee0da4921a261da!8m2!3d38.9491858!4d-77.3958077!16s%2Fg%2F11w9bvycb_)
