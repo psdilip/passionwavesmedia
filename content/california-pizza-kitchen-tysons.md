@@ -9,8 +9,8 @@ date: 2026-12-12
 
 We went back to California Pizza Kitchen at Tysons Corner after a long time.
 
-![A vegetable pizza on a white plate on a wooden table, topped with broccoli, mushrooms, cherry tomatoes, red onion, and melted cheese, with a yellow menu and cream colored booth seats behind it](assets/images/california-pizza-kitchen-tysons/01-veggie-pizza.jpg)
-*The California Veggie Pizza, with a crust so light we barely noticed it.*
+![A vegetable pizza on a white plate on a wooden table, topped with broccoli, mushrooms, tomatoes, red onion, and melted cheese, with a yellow menu and cream colored booth seats behind it](assets/images/california-pizza-kitchen-tysons/01-veggie-pizza.jpg)
+*The California Veggie Pizza, with a crust so light you won't even feel it.*
 
 ### What we ordered
 
@@ -21,7 +21,7 @@ We ordered the Garlic Cream Fettuccine with mushrooms added, along with the Cali
 
 ### The service and the location
 
-Service was good, and we got in with no wait. This location is amazing, always lively with a lot going on, and we loved the experience.
+Service was good, and we got in with no wait. This location is great, always lively with a lot going on, and we loved the experience.
 
 ### Verdict
 
@@ -32,4 +32,4 @@ We recommend it and will be back. We gave it five stars on [Google](https://www.
 <iframe src="https://maps.google.com/maps?q=California+Pizza+Kitchen,+1961+Chain+Bridge+Rd,+McLean,+VA+22102&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" title="California Pizza Kitchen, Tysons Corner"></iframe>
 
 * **Where:** [1961 Chain Bridge Rd, McLean, VA 22102](https://www.google.com/maps/place/California+Pizza+Kitchen/@38.9182292,-77.2221956,17z/data=!4m6!3m5!1s0x89b64aefbbe5efeb:0xe711db8ce44a21f1!8m2!3d38.9182292!4d-77.2221956!16s%2Fg%2F1tm1rbm6)
-* **Inside:** Tysons Corner Center
+* **Inside:** Tysons Corner Center, Level 1
