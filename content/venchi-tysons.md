@@ -29,7 +29,7 @@ It was a good time, and we think it's worth trying. We gave it four stars on [Go
 
 ### Find us
 
-<iframe src="https://maps.google.com/maps?q=Venchi+Chocolate+%26+Gelato+Tysons+Corner,+1961+Chain+Bridge+Rd,+Tysons+Corner+Center&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" title="Venchi Chocolate and Gelato, Tysons Corner"></iframe>
+<iframe src="https://maps.google.com/maps?q=Venchi+Chocolate+%26+Gelato+Tysons+Corner,+1961+Chain+Bridge+Rd,+McLean,+VA+22102&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" title="Venchi Chocolate and Gelato, Tysons Corner"></iframe>
 
-* **Where:** [1961 Chain Bridge Rd, Tysons Corner Center, VA 22102](https://www.google.com/maps/place/Venchi+Chocolate+%26+Gelato+Tysons+Corner/@38.9181337,-77.2224837,17z/data=!4m6!3m5!1s0x89b64b6ed274804f:0x6a191788e20c4b7e!8m2!3d38.9181337!4d-77.2224837!16s%2Fg%2F11jyxf2sz1)
+* **Where:** [1961 Chain Bridge Rd, McLean, VA 22102](https://www.google.com/maps/place/Venchi+Chocolate+%26+Gelato+Tysons+Corner/@38.9181337,-77.2224837,17z/data=!4m6!3m5!1s0x89b64b6ed274804f:0x6a191788e20c4b7e!8m2!3d38.9181337!4d-77.2224837!16s%2Fg%2F11jyxf2sz1)
 * **Inside:** Level 2 of Tysons Corner Center
