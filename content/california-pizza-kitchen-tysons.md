@@ -32,4 +32,4 @@ We recommend it and will be back. We gave it five stars on [Google](https://www.
 <iframe src="https://maps.google.com/maps?q=California+Pizza+Kitchen,+1961+Chain+Bridge+Rd,+McLean,+VA+22102&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" title="California Pizza Kitchen, Tysons Corner"></iframe>
 
 * **Where:** [1961 Chain Bridge Rd, McLean, VA 22102](https://www.google.com/maps/place/California+Pizza+Kitchen/@38.9182292,-77.2221956,17z/data=!4m6!3m5!1s0x89b64aefbbe5efeb:0xe711db8ce44a21f1!8m2!3d38.9182292!4d-77.2221956!16s%2Fg%2F1tm1rbm6)
-* **Inside:** On the lower level of Tysons Corner Center, near Nordstrom
+* **Inside:** Tysons Corner Center
