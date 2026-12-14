@@ -1,9 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 844" width="620" height="844" role="img" aria-label="Flow from idea to published post">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1464" width="700" height="1464" role="img" aria-label="Flow from idea to published post">
 <title>From idea to published post</title>
 <defs>
-<marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4A4560"/></marker>
-<marker id="ah2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FF6B4A"/></marker>
+<marker id="ah" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#4A4560"/></marker>
+<marker id="ah2" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#FF6B4A"/></marker>
 </defs>
 <rect width="100%" height="100%" fill="#FFFFFF"/>
-<rect x="60" y="24" width="340" height="76" rx="14" fill="#FFE3DC" stroke="#FF6B4A" stroke-width="2.5"/><text x="230" y="56" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F1B2E">You</text><text x="230" y="80" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#4A4560">Your idea and notes</text><line x1="230" y1="102" x2="230" y2="140" stroke="#4A4560" stroke-width="2.5" marker-end="url(#ah)"/><rect x="60" y="144" width="340" height="76" rx="14" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/><text x="230" y="176" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F1B2E">Chief of Staff bot</text><text x="230" y="200" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#4A4560">Routes the work and keeps it moving</text><line x1="230" y1="222" x2="230" y2="260" stroke="#4A4560" stroke-width="2.5" marker-end="url(#ah)"/><rect x="60" y="264" width="340" height="76" rx="14" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/><text x="230" y="296" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F1B2E">Writer bot</text><text x="230" y="320" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#4A4560">Drafts in your voice</text><line x1="230" y1="342" x2="230" y2="380" stroke="#4A4560" stroke-width="2.5" marker-end="url(#ah)"/><rect x="60" y="384" width="340" height="76" rx="14" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/><text x="230" y="416" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F1B2E">Critic bot</text><text x="230" y="440" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#4A4560">Checks facts, rules, and layout</text><line x1="230" y1="462" x2="230" y2="500" stroke="#4A4560" stroke-width="2.5" marker-end="url(#ah)"/><rect x="60" y="504" width="340" height="76" rx="14" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/><text x="230" y="536" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F1B2E">Publisher bot</text><text x="230" y="560" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#4A4560">Opens a pull request, never merges</text><line x1="230" y1="582" x2="230" y2="620" stroke="#4A4560" stroke-width="2.5" marker-end="url(#ah)"/><rect x="60" y="624" width="340" height="76" rx="14" fill="#FFE3DC" stroke="#FF6B4A" stroke-width="2.5"/><text x="230" y="656" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F1B2E">You again</text><text x="230" y="680" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#4A4560">Read the preview, approve, and merge</text><line x1="230" y1="702" x2="230" y2="740" stroke="#4A4560" stroke-width="2.5" marker-end="url(#ah)"/><rect x="60" y="744" width="340" height="76" rx="14" fill="#E3F6EA" stroke="#3BB273" stroke-width="2.5"/><text x="230" y="776" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F1B2E">Published</text><text x="230" y="800" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#4A4560">The post goes live on your site</text><path d="M 400 422 H 470 V 302 H 404" fill="none" stroke="#FF6B4A" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#ah2)"/><text x="478" y="358" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#D9441F">REVISE</text><text x="478" y="376" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#4A4560">if a fix</text><text x="478" y="392" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#4A4560">is needed</text>
+<rect x="18" y="24" width="500" height="168" rx="16" fill="#FFE3DC" stroke="#FF6B4A" stroke-width="3.5"/>
+<text x="268" y="86" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#1F1B2E">You</text>
+<text x="268" y="142" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#4A4560">Your idea and notes</text>
+<line x1="268" y1="196" x2="268" y2="228" stroke="#4A4560" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="18" y="232" width="500" height="168" rx="16" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="3.5"/>
+<text x="268" y="286" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#1F1B2E">Chief of Staff bot</text>
+<text x="268" y="334" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#4A4560">Routes the work</text>
+<text x="268" y="372" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#4A4560">and keeps it moving</text>
+<line x1="268" y1="404" x2="268" y2="436" stroke="#4A4560" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="18" y="440" width="500" height="168" rx="16" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="3.5"/>
+<text x="268" y="502" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#1F1B2E">Writer bot</text>
+<text x="268" y="558" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#4A4560">Drafts in your voice</text>
+<line x1="268" y1="612" x2="268" y2="644" stroke="#4A4560" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="18" y="648" width="500" height="168" rx="16" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="3.5"/>
+<text x="268" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#1F1B2E">Critic bot</text>
+<text x="268" y="750" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#4A4560">Checks facts, rules,</text>
+<text x="268" y="788" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#4A4560">and layout</text>
+<line x1="268" y1="820" x2="268" y2="852" stroke="#4A4560" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="18" y="856" width="500" height="168" rx="16" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="3.5"/>
+<text x="268" y="910" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#1F1B2E">Publisher bot</text>
+<text x="268" y="958" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#4A4560">Opens a pull request,</text>
+<text x="268" y="996" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#4A4560">never merges</text>
+<line x1="268" y1="1028" x2="268" y2="1060" stroke="#4A4560" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="18" y="1064" width="500" height="168" rx="16" fill="#FFE3DC" stroke="#FF6B4A" stroke-width="3.5"/>
+<text x="268" y="1126" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#1F1B2E">You again</text>
+<text x="268" y="1174" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#4A4560">Read the preview,</text>
+<text x="268" y="1212" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#4A4560">approve, and merge</text>
+<line x1="268" y1="1236" x2="268" y2="1268" stroke="#4A4560" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="18" y="1272" width="500" height="168" rx="16" fill="#E3F6EA" stroke="#3BB273" stroke-width="3.5"/>
+<text x="268" y="1334" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#1F1B2E">Published</text>
+<text x="268" y="1382" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#4A4560">The post goes live</text>
+<text x="268" y="1420" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#4A4560">on your site</text>
+<path d="M 518 732 H 560 V 524 H 522" fill="none" stroke="#FF6B4A" stroke-width="3.5" stroke-dasharray="8 6" marker-end="url(#ah2)"/>
+<text x="572" y="600" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#D9441F">REVISE</text>
+<text x="572" y="634" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#4A4560">if a fix</text>
+<text x="572" y="666" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#4A4560">is needed</text>
 </svg>
