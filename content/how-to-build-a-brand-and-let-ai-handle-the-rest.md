@@ -11,9 +11,7 @@ date: 2026-12-14
 
 *From idea to published post, with a human gate at the end.*
 
-To keep this simple, I will speak as a writer who runs a made up blog called Field Vellum. It is a made up brand. The roles and steps below are based on the setup Passion Waves Media is building, kept general. Here is how it goes.
-
-It is a made up brand, and it has nothing to do with any real blog of a similar name.
+To keep this simple, I will speak as a writer who runs a made up blog called Field Vellum. It has nothing to do with any real blog of a similar name. The roles and steps below are based on the setup Passion Waves Media is building, kept general. Here is how it goes.
 
 I love writing about the things that make me curious about the world. A covered market might get me thinking about how a city makes room for small shops. I use AI to help turn those questions and notes into posts I can share.
 
