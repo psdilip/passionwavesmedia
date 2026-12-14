@@ -9,32 +9,29 @@
   <text x="600" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1D1A22">The join, as a round trip</text>
   <text x="600" y="58" text-anchor="middle" font-size="15" fill="#6E6A73">The TV shows the code, your phone reads it, and the TV answers back.</text>
 
-  <!-- couch -->
-  <rect x="330" y="356" width="540" height="46" rx="20" fill="#E9E4FF"/>
-  <rect x="350" y="336" width="500" height="30" rx="14" fill="#DCD3FF"/>
-  <text x="600" y="386" text-anchor="middle" font-size="14" font-weight="700" fill="#6B4EE6">The couch</text>
+  <!-- couch: in front of the TV and under the phone -->
+  <rect x="320" y="340" width="770" height="24" rx="10" fill="#DCD3FF"/>
+  <rect x="300" y="362" width="810" height="40" rx="18" fill="#E9E4FF"/>
+  <text x="705" y="388" text-anchor="middle" font-size="14" font-weight="700" fill="#6B4EE6">The couch</text>
 
-  <!-- TV -->
+  <!-- TV: screen centre is (225,191) -->
   <rect x="60" y="80" width="330" height="222" rx="16" fill="#1D1A22"/>
   <rect x="76" y="96" width="298" height="190" rx="8" fill="#F3F0FF"/>
-  <rect x="100" y="302" width="250" height="0"/>
   <rect x="200" y="302" width="50" height="12" fill="#1D1A22"/>
   <rect x="168" y="312" width="114" height="8" rx="4" fill="#1D1A22"/>
-  <!-- QR code on the TV -->
-  <rect x="160" y="150" width="76" height="76" fill="#FFFFFF" stroke="#1D1A22" stroke-width="2"/>
-  <rect x="164" y="154" width="22" height="22" fill="#1D1A22"/><rect x="168" y="158" width="14" height="14" fill="#FFFFFF"/><rect x="171" y="161" width="8" height="8" fill="#1D1A22"/>
-  <rect x="212" y="154" width="22" height="22" fill="#1D1A22"/><rect x="216" y="158" width="14" height="14" fill="#FFFFFF"/><rect x="219" y="161" width="8" height="8" fill="#1D1A22"/>
-  <rect x="164" y="202" width="22" height="22" fill="#1D1A22"/><rect x="168" y="206" width="14" height="14" fill="#FFFFFF"/><rect x="171" y="209" width="8" height="8" fill="#1D1A22"/>
-  <rect x="192" y="182" width="6" height="6" fill="#1D1A22"/><rect x="204" y="190" width="6" height="6" fill="#1D1A22"/><rect x="216" y="210" width="6" height="6" fill="#1D1A22"/>
-  <text x="198" y="250" text-anchor="middle" font-size="14" font-weight="700" fill="#6B4EE6">Scan this code</text>
-  <text x="220" y="62" text-anchor="middle" font-size="15" font-weight="700" fill="#1D1A22">1 · TV shows the code</text>
-
-  <!-- connected message, shown on the way back -->
-  <text x="200" y="282" text-anchor="middle" font-size="16" font-weight="700" fill="#22B0C4" opacity="0">Connected
+  <text x="225" y="66" text-anchor="middle" font-size="15" font-weight="700" fill="#1D1A22">1 · TV shows a code to scan</text>
+  <!-- QR code, centred on the screen -->
+  <rect x="187" y="153" width="76" height="76" fill="#FFFFFF" stroke="#1D1A22" stroke-width="2"/>
+  <rect x="191" y="157" width="22" height="22" fill="#1D1A22"/><rect x="195" y="161" width="14" height="14" fill="#FFFFFF"/><rect x="198" y="164" width="8" height="8" fill="#1D1A22"/>
+  <rect x="235" y="157" width="22" height="22" fill="#1D1A22"/><rect x="239" y="161" width="14" height="14" fill="#FFFFFF"/><rect x="242" y="164" width="8" height="8" fill="#1D1A22"/>
+  <rect x="191" y="201" width="22" height="22" fill="#1D1A22"/><rect x="195" y="205" width="14" height="14" fill="#FFFFFF"/><rect x="198" y="208" width="8" height="8" fill="#1D1A22"/>
+  <rect x="226" y="186" width="6" height="6" fill="#1D1A22"/><rect x="214" y="210" width="6" height="6" fill="#1D1A22"/>
+  <!-- status shown on the way back, under the TV -->
+  <text x="225" y="346" text-anchor="middle" font-size="16" font-weight="700" fill="#22B0C4" opacity="0">Connected
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.84;0.92;0.98;0.99;1" dur="8s" repeatCount="indefinite"/>
   </text>
 
-  <!-- phone -->
+  <!-- phone: screen centre is (890,195) -->
   <rect x="830" y="80" width="120" height="230" rx="20" fill="#FFFFFF" stroke="#1D1A22" stroke-width="3"/>
   <rect x="842" y="100" width="96" height="190" rx="8" fill="#F5F3FF"/>
   <text x="890" y="150" text-anchor="middle" font-size="14" font-weight="700" fill="#6B4EE6">Netflix</text>
@@ -45,14 +42,10 @@
   <text x="890" y="256" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">A</text>
   <text x="890" y="330" text-anchor="middle" font-size="15" font-weight="700" fill="#1D1A22">2 · Phone scans it</text>
 
-  <!-- route: out to phone, back to TV -->
-  <path d="M236 190 C 380 40 680 40 830 190 C 680 330 380 330 236 190" fill="none" stroke="url(#gl)" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
-  <text x="530" y="320" text-anchor="middle" font-size="15" font-weight="700" fill="#E5468A">3 · TV answers back</text>
+  <!-- route the dot travels -->
+  <path d="M225 191 C 380 30 660 30 842 195 C 660 350 380 350 225 191" fill="none" stroke="url(#gl)" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <text x="530" y="333" text-anchor="middle" font-size="15" font-weight="700" fill="#E5468A">3 · TV answers back</text>
 
-  <!-- travelling dot: stops at the phone, then returns -->
-  <circle cx="236" cy="190" r="10" fill="#E5468A" stroke="#FFFFFF" stroke-width="2">
-    <animateMotion dur="8s" repeatCount="indefinite" calcMode="linear"
-      keyPoints="0;0.5;0.5;1" keyTimes="0;0.4;0.6;1"
-      path="M236 190 C 380 40 680 40 830 190 C 680 330 380 330 236 190"/>
-  </circle>
+  <!-- travelling dot: starts on the QR code, pauses at the phone, returns to the TV -->
+  <g transform="translate(225,191)"><circle cx="0" cy="0" r="10" fill="#E5468A" stroke="#FFFFFF" stroke-width="2"><animateMotion dur="8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0.5;0.5;1" keyTimes="0;0.4;0.6;1" path="M0 0 C 155 -161 435 -161 617 4 C 435 159 155 159 0 0"/></circle></g>
 </svg>

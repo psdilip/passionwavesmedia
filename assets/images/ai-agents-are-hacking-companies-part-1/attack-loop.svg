@@ -52,8 +52,6 @@
   <line x1="210" y1="260" x2="210" y2="392" stroke="#6B4EE6" stroke-width="2" stroke-dasharray="4 5"/>
 
   <!-- animation: a packet travels the loop, observe -> think -> act -> check -> observe -->
-  <circle cx="210" cy="205" r="9" fill="#dc2626">
-    <animateMotion dur="4s" repeatCount="indefinite" path="M210 205 L600 205 L990 205 C990 340 210 340 210 262 L210 205"/>
-  </circle>
+  <g transform="translate(210,205)"><circle cx="0" cy="0" r="9" fill="#dc2626"><animateMotion dur="4s" repeatCount="indefinite" path="M0 0 L390 0 L780 0 C780 135 0 135 0 57 L0 0"/></circle></g>
   <text x="600" y="536" text-anchor="middle" font-size="14" fill="#6b7280">The red dot shows one pass through the loop.</text>
 </svg>

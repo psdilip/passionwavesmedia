@@ -2,36 +2,28 @@
   <defs>
     <marker id="arrS" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
   </defs>
-  <rect width="1200" height="420" fill="#ffffff"/>
-  <text x="600" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#111827">How one shot works in Netflix Minigolf</text>
-  <text x="600" y="66" text-anchor="middle" font-size="16" fill="#6b7280">Your phone aims. The TV shows where the ball goes.</text>
+  <rect width="1200" height="420" fill="#FCFAF7"/>
+  <text x="600" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#1D1A22">How one shot works in Netflix Minigolf</text>
+  <text x="600" y="66" text-anchor="middle" font-size="16" fill="#6E6A73">Your phone aims. The TV shows where the ball goes.</text>
 
-  <!-- phone panel -->
+  <!-- left panel: phone -->
   <rect x="30" y="95" width="520" height="290" rx="18" fill="#f5f3ff" stroke="#6B4EE6" stroke-width="2.5"/>
-  <text x="290" y="130" text-anchor="middle" font-size="18" font-weight="700" fill="#3b2a8f">On your phone</text>
-  <rect x="335" y="150" width="110" height="200" rx="18" fill="#ffffff" stroke="#374151" stroke-width="3"/>
-  <!-- step markers -->
-  <circle cx="90" cy="190" r="16" fill="#6B4EE6"/><text x="90" y="196" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text>
-  <text x="112" y="195" font-size="14" fill="#374151">Press and hold</text>
-  <circle cx="90" cy="262" r="16" fill="#6B4EE6"/><text x="90" y="268" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text>
-  <text x="112" y="267" font-size="14" fill="#374151">Drag your thumb back</text>
-  <circle cx="90" cy="334" r="16" fill="#6B4EE6"/><text x="90" y="340" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
-  <text x="112" y="339" font-size="14" fill="#374151">Let go to swing</text>
-  <!-- thumb drag arrow inside phone -->
-  <line x1="390" y1="250" x2="390" y2="300" stroke="#dc2626" stroke-width="3" marker-end="url(#arrS)"/>
-  <circle cx="390" cy="240" r="9" fill="#dc2626"/>
+  <text x="290" y="128" text-anchor="middle" font-size="18" font-weight="700" fill="#3b2a8f">On your phone</text>
+  <rect x="235" y="150" width="110" height="150" rx="18" fill="#ffffff" stroke="#374151" stroke-width="3"/>
+  <circle cx="290" cy="216" r="9" fill="#dc2626"/>
+  <line x1="290" y1="228" x2="290" y2="266" stroke="#dc2626" stroke-width="3"/>
+  <polygon points="280,262 300,262 290,278" fill="#374151"/>
+  <text x="290" y="336" text-anchor="middle" font-size="15" fill="#374151">1 · Press and hold     2 · Drag your thumb back</text>
+  <text x="290" y="358" text-anchor="middle" font-size="15" fill="#374151">3 · Let go to swing</text>
 
-  <!-- TV panel -->
+  <!-- right panel: TV -->
   <rect x="650" y="95" width="520" height="290" rx="18" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.5"/>
-  <text x="910" y="130" text-anchor="middle" font-size="18" font-weight="700" fill="#14532d">On the TV</text>
+  <text x="910" y="128" text-anchor="middle" font-size="18" font-weight="700" fill="#14532d">On the TV</text>
   <rect x="690" y="150" width="440" height="200" rx="12" fill="#ecfdf5" stroke="#16a34a" stroke-width="2"/>
   <path d="M720 320 C820 180 1000 180 1100 310" fill="none" stroke="#16a34a" stroke-width="3" stroke-dasharray="6 6"/>
   <circle cx="720" cy="320" r="10" fill="#ffffff" stroke="#374151" stroke-width="2"/>
-  <circle cx="1100" cy="310" r="13" fill="#111827"/>
-  <text x="1100" y="345" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Hole</text>
-  <text x="910" y="375" text-anchor="middle" font-size="14" fill="#374151">The ball follows your swing on the course.</text>
-  <circle cx="720" cy="320" r="9" fill="#dc2626">
-    <animateMotion dur="3s" repeatCount="indefinite" path="M720 320 C820 180 1000 180 1100 310"/>
-  </circle>
-  <circle cx="720" cy="320" r="9" fill="#dc2626"/>
+  <circle cx="1100" cy="310" r="13" fill="#1D1A22"/>
+  <text x="910" y="368" text-anchor="middle" font-size="15" fill="#374151">The ball follows your swing to the hole.</text>
+  <!-- the ball: shape at (0,0) inside a group placed at its start point -->
+  <g transform="translate(720,320)"><circle cx="0" cy="0" r="9" fill="#dc2626"><animateMotion dur="3s" repeatCount="indefinite" path="M0 0 C100 -140 280 -140 380 -10"/></circle></g>
 </svg>
