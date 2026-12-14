@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="380" fill="#ffffff"/>
+  <text x="600" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#111827">What Netflix games can't do yet</text>
+  <text x="600" y="66" text-anchor="middle" font-size="16" fill="#6b7280">Four limits from Netflix's help pages.</text>
+
+  <!-- tile 1 -->
+  <rect x="30" y="100" width="270" height="250" rx="16" fill="#fef2f2" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="165" y="146" text-anchor="middle" font-size="46" font-weight="700" fill="#dc2626">X</text>
+  <text x="165" y="194" text-anchor="middle" font-size="17" font-weight="700" fill="#991b1b">No gamepad</text>
+  <text x="165" y="222" text-anchor="middle" font-size="14" fill="#374151">Physical controllers</text>
+  <text x="165" y="240" text-anchor="middle" font-size="14" fill="#374151">aren't supported yet.</text>
+  <text x="165" y="282" text-anchor="middle" font-size="13" fill="#6b7280">Use a phone instead.</text>
+
+  <!-- tile 2 -->
+  <rect x="330" y="100" width="270" height="250" rx="16" fill="#fef2f2" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="465" y="146" text-anchor="middle" font-size="46" font-weight="700" fill="#dc2626">1:1</text>
+  <text x="465" y="194" text-anchor="middle" font-size="17" font-weight="700" fill="#991b1b">One phone each</text>
+  <text x="465" y="222" text-anchor="middle" font-size="14" fill="#374151">Every player needs</text>
+  <text x="465" y="240" text-anchor="middle" font-size="14" fill="#374151">their own phone.</text>
+  <text x="465" y="282" text-anchor="middle" font-size="13" fill="#6b7280">Friends each need one.</text>
+
+  <!-- tile 3 -->
+  <rect x="630" y="100" width="270" height="250" rx="16" fill="#fef2f2" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="765" y="146" text-anchor="middle" font-size="46" font-weight="700" fill="#dc2626">iOS</text>
+  <text x="765" y="194" text-anchor="middle" font-size="17" font-weight="700" fill="#991b1b">Version floor</text>
+  <text x="765" y="222" text-anchor="middle" font-size="14" fill="#374151">iPhone and iPad need</text>
+  <text x="765" y="240" text-anchor="middle" font-size="14" fill="#374151">iOS or iPadOS 17.</text>
+  <text x="765" y="282" text-anchor="middle" font-size="13" fill="#6b7280">Android needs the Netflix app.</text>
+
+  <!-- tile 4 -->
+  <rect x="930" y="100" width="250" height="250" rx="16" fill="#fef2f2" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="1055" y="146" text-anchor="middle" font-size="46" font-weight="700" fill="#dc2626">4</text>
+  <text x="1055" y="194" text-anchor="middle" font-size="17" font-weight="700" fill="#991b1b">Remote play limited</text>
+  <text x="1055" y="222" text-anchor="middle" font-size="14" fill="#374151">Only four games work</text>
+  <text x="1055" y="240" text-anchor="middle" font-size="14" fill="#374151">with friends in other homes:</text>
+  <text x="1055" y="258" text-anchor="middle" font-size="14" fill="#374151">Boggle Party, Minigolf,</text>
+  <text x="1055" y="276" text-anchor="middle" font-size="14" fill="#374151">Pictionary, Scrabble Shake-Up</text>
+</svg>
