@@ -65,6 +65,12 @@ Ask these about every system before it goes live.
 
 Any yes needs a fix first.
 
+### These are initial findings
+
+This is what public reporting shows so far, not everything there is to know.
+
+Your company's own systems and habits matter more than any headline, so start there.
+
 ### Your move
 
 Ask one question at your next standup: do we have any permanent keys that never expire?

@@ -62,6 +62,12 @@ Revoke it, rotate the secrets it touched, then check for unauthorized cloud chan
 
 ![Board: three columns for developer, team lead, and manager. Each has three ticket cards with an owner and a time estimate](assets/images/ai-agents-are-hacking-companies-part-2/ticket-board.svg)
 
+### These are initial findings
+
+These are the easy starting points, not the full list.
+
+Every company builds and ships software differently, so the real work starts with your own systems and your own team.
+
 ### Your move
 
 Pick one card from your column.
