@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrG" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+  </defs>
+  <rect width="1200" height="360" fill="#ffffff"/>
+  <text x="600" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#111827">Game night setup: five checks before the first join</text>
+  <text x="600" y="66" text-anchor="middle" font-size="16" fill="#6b7280">Do these once, before anyone sits down.</text>
+
+  <rect x="30" y="110" width="200" height="120" rx="14" fill="#f5f3ff" stroke="#6B4EE6" stroke-width="2.5"/>
+  <text x="130" y="155" text-anchor="middle" font-size="16" font-weight="700" fill="#3b2a8f">1. TV on Netflix</text>
+  <text x="130" y="182" text-anchor="middle" font-size="13" fill="#374151">Open Games,</text>
+  <text x="130" y="200" text-anchor="middle" font-size="13" fill="#374151">pick a game</text>
+
+  <rect x="265" y="110" width="200" height="120" rx="14" fill="#f5f3ff" stroke="#6B4EE6" stroke-width="2.5"/>
+  <text x="365" y="155" text-anchor="middle" font-size="16" font-weight="700" fill="#3b2a8f">2. Phones ready</text>
+  <text x="365" y="182" text-anchor="middle" font-size="13" fill="#374151">Netflix app (Android)</text>
+  <text x="365" y="200" text-anchor="middle" font-size="13" fill="#374151">iOS 17+ (iPhone, iPad)</text>
+
+  <rect x="500" y="110" width="200" height="120" rx="14" fill="#f5f3ff" stroke="#6B4EE6" stroke-width="2.5"/>
+  <text x="600" y="155" text-anchor="middle" font-size="16" font-weight="700" fill="#3b2a8f">3. One phone each</text>
+  <text x="600" y="182" text-anchor="middle" font-size="13" fill="#374151">No gamepads.</text>
+  <text x="600" y="200" text-anchor="middle" font-size="13" fill="#374151">Count the players first</text>
+
+  <rect x="735" y="110" width="200" height="120" rx="14" fill="#f5f3ff" stroke="#6B4EE6" stroke-width="2.5"/>
+  <text x="835" y="155" text-anchor="middle" font-size="16" font-weight="700" fill="#3b2a8f">4. Scan and join</text>
+  <text x="835" y="182" text-anchor="middle" font-size="13" fill="#374151">QR on the TV,</text>
+  <text x="835" y="200" text-anchor="middle" font-size="13" fill="#374151">one phone at a time</text>
+
+  <rect x="970" y="110" width="200" height="120" rx="14" fill="#16a34a"/>
+  <text x="1070" y="155" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">5. Play</text>
+  <text x="1070" y="182" text-anchor="middle" font-size="13" fill="#ecfdf5">Press and hold</text>
+  <text x="1070" y="200" text-anchor="middle" font-size="13" fill="#ecfdf5">to start your turn</text>
+
+  <line x1="230" y1="170" x2="261" y2="170" stroke="#374151" stroke-width="3" marker-end="url(#arrG)"/>
+  <line x1="465" y1="170" x2="496" y2="170" stroke="#374151" stroke-width="3" marker-end="url(#arrG)"/>
+  <line x1="700" y1="170" x2="731" y2="170" stroke="#374151" stroke-width="3" marker-end="url(#arrG)"/>
+  <line x1="935" y1="170" x2="966" y2="170" stroke="#374151" stroke-width="3" marker-end="url(#arrG)"/>
+
+  <rect x="30" y="265" width="1140" height="60" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="600" y="302" text-anchor="middle" font-size="16" font-weight="700" fill="#991b1b">Check step 1 first. A Netflix game needs a Netflix TV or computer browser to start.</text>
+</svg>

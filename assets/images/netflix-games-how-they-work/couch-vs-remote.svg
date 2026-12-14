@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="380" fill="#ffffff"/>
+  <text x="600" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#111827">Same room or different homes?</text>
+  <text x="600" y="66" text-anchor="middle" font-size="16" fill="#6b7280">Remote play works in only four games.</text>
+
+  <rect x="30" y="95" width="540" height="260" rx="18" fill="#f5f3ff" stroke="#6B4EE6" stroke-width="2.5"/>
+  <text x="300" y="132" text-anchor="middle" font-size="20" font-weight="700" fill="#3b2a8f">Same room</text>
+  <text x="300" y="165" text-anchor="middle" font-size="15" fill="#374151">Scan the TV's QR code with each phone</text>
+  <text x="300" y="195" text-anchor="middle" font-size="15" fill="#374151">Works for TV games that use phone controllers</text>
+  <text x="300" y="225" text-anchor="middle" font-size="15" fill="#374151">Up to four players in Minigolf</text>
+  <rect x="90" y="265" width="420" height="44" rx="10" fill="#6B4EE6"/>
+  <text x="300" y="293" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">Most of the library</text>
+
+  <rect x="630" y="95" width="540" height="260" rx="18" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="900" y="132" text-anchor="middle" font-size="20" font-weight="700" fill="#14532d">Different homes</text>
+  <text x="900" y="165" text-anchor="middle" font-size="15" fill="#374151">Friends list in the Netflix Game Controller</text>
+  <text x="900" y="195" text-anchor="middle" font-size="15" fill="#374151">Each person uses their own TV or browser</text>
+  <text x="900" y="225" text-anchor="middle" font-size="15" fill="#374151">Four games: Boggle Party, Minigolf,</text>
+  <text x="900" y="245" text-anchor="middle" font-size="15" fill="#374151">Pictionary, Scrabble Shake-Up</text>
+  <rect x="690" y="275" width="420" height="44" rx="10" fill="#16a34a"/>
+  <text x="900" y="303" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">Only these four games</text>
+</svg>

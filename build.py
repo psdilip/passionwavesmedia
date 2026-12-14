@@ -42,6 +42,8 @@ def _inline(text):
     text = re.sub(r"(?<!!)\[([^\]]+)\]\(([^)]+)\)", _stash_link, text)
     text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", text)
+    text = re.sub(r"==([^=\n]+)==", r"<mark>\1</mark>", text)
+    text = re.sub(r"\+\+([^+\n]+)\+\+", r"<u>\1</u>", text)
     text = re.sub(r"!\[([^\]]*)\]\(\x01(\d+)\x01\)", lambda m: f'<img src="{urls[int(m.group(2))]}" alt="{m.group(1)}">', text)
     text = re.sub(r"\[([^\]]+)\]\(\x01(\d+)\x01\)", lambda m: f'<a href="{urls[int(m.group(2))]}">{m.group(1)}</a>', text)
     text = re.sub(r"\x00(\d+)\x00", lambda m: "<code>" + html.escape(codes[int(m.group(1))], quote=False) + "</code>", text)
@@ -65,6 +67,8 @@ def md_to_html(md):
         if line.strip().startswith("<iframe") and line.strip().endswith("</iframe>"):
             cls = "video-embed" if "youtube.com/embed" in line else "map-embed"
             out.append(f'<div class="{cls}">{line.strip()}</div>'); i += 1; continue
+        if line.strip() == ":::break":
+            out.append('<div class="sec-break" aria-hidden="true"><span>&#10022;</span></div>'); i += 1; continue
         if re.match(r"^\s*-{3,}\s*$", line):
             out.append("<hr>"); i += 1; continue
         h = re.match(r"^(#{1,4})\s+(.*)$", line)
@@ -74,6 +78,9 @@ def md_to_html(md):
             buf = []
             while i < len(lines) and lines[i].lstrip().startswith(">"):
                 buf.append(re.sub(r"^\s*>\s?", "", lines[i])); i += 1
+            if len(buf) > 1 and buf[-1].lstrip().startswith("~ "):
+                cite = buf.pop().lstrip()[2:]
+                out.append("<blockquote><p>" + _inline(" ".join(buf)) + "</p><cite>" + _inline(cite) + "</cite></blockquote>"); continue
             out.append("<blockquote>" + _inline(" ".join(buf)) + "</blockquote>"); continue
         if re.match(r"^\s*[-*]\s+", line):
             buf = []
@@ -87,10 +94,14 @@ def md_to_html(md):
             out.append("<ol>" + "".join(f"<li>{_inline(x)}</li>" for x in buf) + "</ol>"); continue
         buf = []
         while (i < len(lines) and lines[i].strip() != ""
-               and not re.match(r"^(#{1,4})\s|^\s*[-*]\s+|^\s*\d+\.\s+|^\s*>", lines[i])
+               and not re.match(r"^(#{1,4})\s|^\s*[-*]\s+|^\s*\d+\.\s+|^\s*>|^:::break\s*$", lines[i])
                and not lines[i].strip().startswith("```")):
             buf.append(lines[i]); i += 1
-        out.append("<p>" + _inline(" ".join(buf)) + "</p>")
+        raw = " ".join(buf).strip()
+        if re.fullmatch(r"\*\*[^*]+\*\*", raw):
+            out.append('<p class="keyline">' + _inline(raw) + "</p>")
+        else:
+            out.append("<p>" + _inline(raw) + "</p>")
     return "\n".join(out)
 
 
