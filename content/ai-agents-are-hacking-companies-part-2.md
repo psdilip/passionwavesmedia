@@ -1,5 +1,5 @@
 ---
-title: AI Agents Are Breaking In. Here Is How Companies Fight Back.
+title: "Part 2 of 2: AI Agents Are Breaking In. Here Is How Companies Fight Back."
 slug: ai-agents-are-hacking-companies-part-2
 category: AWS
 tags: AI Agents, Cybersecurity, Credentials, Secrets, Zero Trust, Incident Response
