@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" font-family="Helvetica, Arial, sans-serif">
+<rect width="1000" height="460" fill="#FFFFFF"/>
+<rect x="30" y="30" width="290" height="150" rx="12" fill="#FFE3DC" stroke="#FF6B4A" stroke-width="2.5"/>
+<text x="175.0" y="64" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B2E">Tier 1: stop the business</text>
+<text x="175.0" y="88" text-anchor="middle" font-size="13" fill="#4A4560">Tested fallback, 2nd region or provider</text>
+<rect x="355" y="30" width="290" height="150" rx="12" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/>
+<text x="500.0" y="64" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B2E">Tier 2: slow down</text>
+<text x="500.0" y="88" text-anchor="middle" font-size="13" fill="#4A4560">Degrade gracefully, tell users</text>
+<rect x="680" y="30" width="290" height="150" rx="12" fill="#E8F7EE" stroke="#14532d" stroke-width="2.5"/>
+<text x="825.0" y="64" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B2E">Tier 3: can wait</text>
+<text x="825.0" y="88" text-anchor="middle" font-size="13" fill="#4A4560">Accept the delay, document it</text>
+<rect x="30" y="230" width="940" height="70" rx="12" fill="#FFF8E6" stroke="#F2A93B" stroke-width="2.5"/>
+<text x="500" y="262" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B2E">Every tier: retry with backoff, cap the attempts, and health-check the server itself</text>
+<text x="500" y="284" text-anchor="middle" font-size="13" fill="#4A4560">These rules apply whatever tier the service sits in.</text>
+<rect x="30" y="330" width="940" height="100" rx="12" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/>
+<text x="500" y="366" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B2E">Notification path, kept outside the systems above</text>
+<text x="500" y="392" text-anchor="middle" font-size="13" fill="#4A4560">Mobile push, phone tree, or a second messaging tool that does not share the failing platform.</text>
+</svg>

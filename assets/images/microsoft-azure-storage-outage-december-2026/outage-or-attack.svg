@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4A4560"/></marker></defs>
+<rect width="900" height="520" fill="#FFFFFF"/>
+<rect x="300" y="24" width="300" height="56" rx="12" fill="#FFE3DC" stroke="#FF6B4A" stroke-width="2.5"/>
+<text x="450.0" y="58.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B2E">Your service is down</text>
+<line x1="450" y1="80" x2="450" y2="116" stroke="#4A4560" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="300" y="116" width="300" height="56" rx="12" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/>
+<text x="450.0" y="150.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B2E">Open the vendor status page</text>
+<line x1="450" y1="172" x2="450" y2="208" stroke="#4A4560" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="270" y="208" width="360" height="64" rx="12" fill="#FFF8E6" stroke="#F2A93B" stroke-width="2.5"/>
+<text x="450.0" y="246.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B2E">Does it name a cybersecurity event?</text>
+<line x1="270" y1="240" x2="200" y2="284" stroke="#4A4560" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="214" y="232" font-size="15" font-weight="700" fill="#14532d">No</text>
+<line x1="630" y1="240" x2="700" y2="284" stroke="#4A4560" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="652" y="232" font-size="15" font-weight="700" fill="#9a1b1b">Yes</text>
+<rect x="60" y="284" width="280" height="64" rx="12" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/>
+<text x="200.0" y="322.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B2E">Track the timeline</text>
+<line x1="200" y1="348" x2="200" y2="384" stroke="#4A4560" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="60" y="384" width="280" height="56" rx="12" fill="#E8F7EE" stroke="#14532d" stroke-width="2.5"/>
+<text x="200.0" y="418.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B2E">Check your own dependencies</text>
+<rect x="560" y="284" width="280" height="64" rx="12" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/>
+<text x="700.0" y="322.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B2E">Follow the vendor's security steps</text>
+<line x1="700" y1="348" x2="700" y2="384" stroke="#4A4560" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="560" y="384" width="280" height="56" rx="12" fill="#E8F7EE" stroke="#14532d" stroke-width="2.5"/>
+<text x="700.0" y="418.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B2E">Patch, then rotate keys</text>
+</svg>

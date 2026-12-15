@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Helvetica, Arial, sans-serif"><rect width="1000" height="560" fill="#FFFFFF"/>
+<text x="170" y="36" text-anchor="middle" font-size="15" font-weight="700" fill="#4A4560">Human title</text>
+<text x="500" y="36" text-anchor="middle" font-size="15" font-weight="700" fill="#4A4560">What the AI helper does</text>
+<text x="830" y="36" text-anchor="middle" font-size="15" font-weight="700" fill="#4A4560">What you keep</text>
+<rect x="30" y="54" width="280" height="56" rx="12" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/>
+<text x="170" y="88" text-anchor="middle" font-size="17" font-weight="700" fill="#1F1B2E">Acquisitions editor</text>
+<rect x="330" y="54" width="340" height="56" rx="12" fill="#FFFFFF" stroke="#B8B3C4" stroke-width="2"/>
+<text x="500" y="88" text-anchor="middle" font-size="15" font-weight="400" fill="#1F1B2E">Turns your idea into a brief</text>
+<rect x="690" y="54" width="280" height="56" rx="12" fill="#FFE3DC" stroke="#FF6B4A" stroke-width="2.5"/>
+<text x="830" y="88" text-anchor="middle" font-size="14" font-weight="400" fill="#1F1B2E">You confirm the brief (Gate 1)</text>
+<rect x="30" y="116" width="280" height="56" rx="12" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/>
+<text x="170" y="150" text-anchor="middle" font-size="17" font-weight="700" fill="#1F1B2E">Research editor</text>
+<rect x="330" y="116" width="340" height="56" rx="12" fill="#FFFFFF" stroke="#B8B3C4" stroke-width="2"/>
+<text x="500" y="150" text-anchor="middle" font-size="15" font-weight="400" fill="#1F1B2E">Finds a primary source for each claim</text>
+<rect x="690" y="116" width="280" height="56" rx="12" fill="#FFE3DC" stroke="#FF6B4A" stroke-width="2.5"/>
+<text x="830" y="150" text-anchor="middle" font-size="14" font-weight="400" fill="#1F1B2E">You check any source you doubt</text>
+<rect x="30" y="178" width="280" height="56" rx="12" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/>
+<text x="170" y="212" text-anchor="middle" font-size="17" font-weight="700" fill="#1F1B2E">Writer</text>
+<rect x="330" y="178" width="340" height="56" rx="12" fill="#FFFFFF" stroke="#B8B3C4" stroke-width="2"/>
+<text x="500" y="212" text-anchor="middle" font-size="15" font-weight="400" fill="#1F1B2E">Drafts from the brief and the sources</text>
+<rect x="690" y="178" width="280" height="56" rx="12" fill="#FFE3DC" stroke="#FF6B4A" stroke-width="2.5"/>
+<text x="830" y="212" text-anchor="middle" font-size="14" font-weight="400" fill="#1F1B2E">You read the draft for your voice</text>
+<rect x="30" y="240" width="280" height="56" rx="12" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/>
+<text x="170" y="274" text-anchor="middle" font-size="17" font-weight="700" fill="#1F1B2E">Fact-checker</text>
+<rect x="330" y="240" width="340" height="56" rx="12" fill="#FFFFFF" stroke="#B8B3C4" stroke-width="2"/>
+<text x="500" y="274" text-anchor="middle" font-size="15" font-weight="400" fill="#1F1B2E">Matches each claim to its source</text>
+<rect x="690" y="240" width="280" height="56" rx="12" fill="#FFE3DC" stroke="#FF6B4A" stroke-width="2.5"/>
+<text x="830" y="274" text-anchor="middle" font-size="14" font-weight="400" fill="#1F1B2E">You confirm unsourced claims are gone</text>
+<rect x="30" y="302" width="280" height="56" rx="12" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/>
+<text x="170" y="336" text-anchor="middle" font-size="17" font-weight="700" fill="#1F1B2E">Copy editor</text>
+<rect x="330" y="302" width="340" height="56" rx="12" fill="#FFFFFF" stroke="#B8B3C4" stroke-width="2"/>
+<text x="500" y="336" text-anchor="middle" font-size="15" font-weight="400" fill="#1F1B2E">Applies the site layout and checks it</text>
+<rect x="690" y="302" width="280" height="56" rx="12" fill="#FFE3DC" stroke="#FF6B4A" stroke-width="2.5"/>
+<text x="830" y="336" text-anchor="middle" font-size="14" font-weight="400" fill="#1F1B2E">You review the layout</text>
+<rect x="30" y="364" width="280" height="56" rx="12" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/>
+<text x="170" y="398" text-anchor="middle" font-size="17" font-weight="700" fill="#1F1B2E">Visual editor</text>
+<rect x="330" y="364" width="340" height="56" rx="12" fill="#FFFFFF" stroke="#B8B3C4" stroke-width="2"/>
+<text x="500" y="398" text-anchor="middle" font-size="15" font-weight="400" fill="#1F1B2E">Draws and checks each diagram</text>
+<rect x="690" y="364" width="280" height="56" rx="12" fill="#FFE3DC" stroke="#FF6B4A" stroke-width="2.5"/>
+<text x="830" y="398" text-anchor="middle" font-size="14" font-weight="400" fill="#1F1B2E">You view the rendered image</text>
+<rect x="30" y="426" width="280" height="56" rx="12" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/>
+<text x="170" y="460" text-anchor="middle" font-size="17" font-weight="700" fill="#1F1B2E">Social editor</text>
+<rect x="330" y="426" width="340" height="56" rx="12" fill="#FFFFFF" stroke="#B8B3C4" stroke-width="2"/>
+<text x="500" y="460" text-anchor="middle" font-size="15" font-weight="400" fill="#1F1B2E">Drafts posts and posts nothing</text>
+<rect x="690" y="426" width="280" height="56" rx="12" fill="#FFE3DC" stroke="#FF6B4A" stroke-width="2.5"/>
+<text x="830" y="460" text-anchor="middle" font-size="14" font-weight="400" fill="#1F1B2E">You approve each post (Gate 2)</text>
+<rect x="30" y="488" width="280" height="56" rx="12" fill="#F3F0FF" stroke="#6B4EE6" stroke-width="2.5"/>
+<text x="170" y="522" text-anchor="middle" font-size="17" font-weight="700" fill="#1F1B2E">Audience analyst</text>
+<rect x="330" y="488" width="340" height="56" rx="12" fill="#FFFFFF" stroke="#B8B3C4" stroke-width="2"/>
+<text x="500" y="522" text-anchor="middle" font-size="15" font-weight="400" fill="#1F1B2E">Reads the monthly results</text>
+<rect x="690" y="488" width="280" height="56" rx="12" fill="#FFE3DC" stroke="#FF6B4A" stroke-width="2.5"/>
+<text x="830" y="522" text-anchor="middle" font-size="14" font-weight="400" fill="#1F1B2E">You decide the next brief</text>
+</svg>
