@@ -1,7 +1,7 @@
 ---
 title: "Personal Website on AWS, Part 2: CloudFront & SSL"
 slug: personal-website-on-aws-part-2
-category: AWS
+category: Cloud
 tags: AWS, CloudFront, Route 53, SSL
 excerpt: Turn the bare S3 site from Part 1 into a real HTTPS site on your own domain, served fast from CloudFront's edge network.
 date: 2021-05-31

@@ -1,7 +1,7 @@
 ---
 title: Windows Access via Session Manager, No RDP Port
 slug: session-manager-windows-no-rdp-port
-category: AWS
+category: Cloud
 tags: AWS, EC2, Session Manager, Security
 excerpt: Get shell and RDP access to a Windows EC2 instance through Systems Manager, then close port 3389 in the security group for good.
 date: 2022-01-01

@@ -1,7 +1,7 @@
 ---
 title: "Part 2 of 2: A Resilience Plan That Does Not Rely on One Provider"
 slug: microsoft-outage-resilience-part-2
-category: AWS
+category: Cloud
 tags: Resilience, Architecture, Azure, Microsoft 365, GitHub Actions, Hybrid Cloud, Incident Response
 excerpt: Build a plan around the five outage patterns, so the work that matters keeps running when any one provider has a bad day.
 date: 2026-12-15

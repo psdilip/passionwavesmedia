@@ -1,7 +1,7 @@
 ---
 title: A Secure SFTP Setup with AWS Transfer Family and Network Firewall
 slug: secure-sftp-transfer-family-network-firewall
-category: AWS
+category: Cloud
 tags: AWS, Transfer Family, SFTP, Network Firewall, VPC, Security
 excerpt: A VPC design that fronts AWS Transfer Family SFTP servers with AWS Network Firewall, so only allowlisted IPs ever reach port 22, plus the identity provider and hardening choices that go with it.
 date: 2026-08-10

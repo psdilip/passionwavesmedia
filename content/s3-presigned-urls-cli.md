@@ -1,7 +1,7 @@
 ---
 title: Presigned URLs for S3 with the CLI
 slug: s3-presigned-urls-cli
-category: AWS
+category: Cloud
 tags: AWS, S3, CLI, Presigned URLs
 excerpt: A walkthrough for sharing a single private S3 object temporarily, no public bucket required.
 date: 2022-05-18

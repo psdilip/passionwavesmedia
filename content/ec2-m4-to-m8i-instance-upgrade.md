@@ -1,7 +1,7 @@
 ---
 title: Upgrading EC2 from M4.xlarge to M8i.xlarge
 slug: ec2-m4-to-m8i-instance-upgrade
-category: AWS
+category: Cloud
 tags: AWS, EC2, Instance Types, Right-Sizing, Windows, Cost Optimization
 excerpt: What we learned upgrading a long-running Windows EC2 instance four hardware generations at once, the AD outage it caused, and how we'd plan it differently next time.
 date: 2026-08-08

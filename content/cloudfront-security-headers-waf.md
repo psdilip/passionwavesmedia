@@ -1,7 +1,7 @@
 ---
 title: "Implementing Security Headers with CloudFront — Architecture and Step-by-Step Guide"
 slug: cloudfront-security-headers-waf
-category: AWS
+category: Cloud
 tags: AWS, CloudFront, WAF, Security Headers, CSP, ALB, Security
 excerpt: CloudFront is built for latency and global delivery — but its response headers policies make it one of the cleanest ways to add a security layer to any web application running behind an ALB.
 date: 2026-10-01

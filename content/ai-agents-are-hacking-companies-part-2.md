@@ -1,7 +1,7 @@
 ---
 title: "Part 2 of 2: AI Agents Are Breaking In. Here Is How Companies Fight Back."
 slug: ai-agents-are-hacking-companies-part-2
-category: AWS
+category: Security
 tags: AI Agents, Cybersecurity, Credentials, Secrets, Zero Trust, Incident Response
 excerpt: The fixes for AI-run break-ins are mostly simple. Here are the four doors to close, the release check, and the tickets each role can open this week.
 date: 2026-12-14

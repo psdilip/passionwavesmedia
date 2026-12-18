@@ -1,7 +1,7 @@
 ---
 title: "Netflix Games: Your Phone Is the Controller"
 slug: netflix-games-how-they-work
-category: AWS
+category: Tech
 tags: Netflix, Games, Party Games, Smart TV, Mobile Controllers, Game Design
 excerpt: Netflix games run on your TV and use your phone as the controller. Here is how the join works, what it cannot do yet, and why the best ones are built for the living room.
 date: 2026-12-14

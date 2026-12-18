@@ -1,7 +1,7 @@
 ---
 title: A Foundational AWS Architecture for IoT Device Workflows
 slug: iot-aws-foundational-architecture
-category: AWS
+category: Cloud
 tags: AWS, IoT, IoT Core, DynamoDB, Athena, QuickSight, Architecture
 excerpt: A starting-point architecture for taking data off an IoT device and turning it into something you can query, monitor, and hand back to customers.
 date: 2026-08-08

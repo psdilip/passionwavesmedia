@@ -1,7 +1,7 @@
 ---
 title: "Part 1 of 2: AI Agents Are Breaking Into Companies. Here Is What Is Happening."
 slug: ai-agents-are-hacking-companies-part-1
-category: AWS
+category: Security
 tags: AI Agents, Cybersecurity, Data Breaches, Credentials, Threat Intelligence
 excerpt: AI agents are now running real break-ins against governments and companies. Here is what is happening, why it works, and what to check first.
 date: 2026-12-14

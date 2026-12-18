@@ -1,7 +1,7 @@
 ---
 title: "Part 1 of 2: Microsoft Outages Repeat the Same Five Patterns"
 slug: microsoft-outage-patterns-part-1
-category: AWS
+category: Cloud
 tags: Azure, Microsoft 365, GitHub Actions, Copilot, Outage, Incident Analysis, Resilience
 excerpt: I read eleven Microsoft-linked outage reports from the past year, and most came from a change, spread through a shared service, and worsened by retries.
 date: 2026-12-15

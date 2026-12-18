@@ -1,7 +1,7 @@
 ---
 title: "How Browsers and Servers Talk — and Why Security Headers Matter"
 slug: web-security-headers-explained
-category: AWS
+category: Security
 tags: Security Headers, CSP, Penetration Testing, Burp Suite, Web Security, AWS
 excerpt: Before you configure a single security header, you need to understand what's happening between the browser and the server — and how a penetration test reveals where that communication is unprotected.
 date: 2026-10-01

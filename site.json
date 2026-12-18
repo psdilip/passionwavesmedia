@@ -19,7 +19,9 @@
   },
 
   "categories": {
-    "AWS":      "#6B4EE6",
+    "Cloud":    "#6B4EE6",
+    "Security": "#B0303A",
+    "Tech":     "#5B7DB1",
     "Travel":   "#22B0C4",
     "How-To":   "#FF6B4A",
     "Food":     "#E5468A",

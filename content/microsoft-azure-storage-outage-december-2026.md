@@ -1,7 +1,7 @@
 ---
 title: "Not Every Cloud Outage Is an Attack: What Microsoft Said About Azure Storage"
 slug: microsoft-azure-storage-outage-december-2026
-category: AWS
+category: Cloud
 tags: Azure, Microsoft, Outage, Cloud, Status Page, Incident Response
 excerpt: Microsoft's December 13 Azure storage outage came with a status page that shows the cause, the timeline, and the early finding that it was not a cyberattack.
 date: 2026-12-15
